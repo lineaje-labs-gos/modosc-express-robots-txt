@@ -1,6 +1,6 @@
 {
   "name": "express-robots-txt",
-  "version": "0.5.0-lineaje-01",
+  "version": "0.5.0-lineaje-02",
   "description": "Express middleware to serve and generate robots.txt",
   "main": "index.js",
   "directories": {
