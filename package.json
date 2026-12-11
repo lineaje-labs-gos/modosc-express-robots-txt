@@ -50,5 +50,11 @@
     "testMatch": [
       "<rootDir>/test/index.js"
     ]
+  },
+  "overrides": {
+    "body-parser": ">=1.20.9"
+  },
+  "resolutions": {
+    "body-parser": ">=1.20.9"
   }
 }
